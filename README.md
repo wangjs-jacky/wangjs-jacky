@@ -50,9 +50,9 @@ Interactive, open-to-read visual guides distilled from real engineering work —
 
 | Book | What you'll learn | Link |
 | --- | --- | :---: |
-| [**Coding Agent Context Handoff**](https://handoff.book.paws.rodeo/)<br /><sub>别被一个 Coding Agent 锁死：彻底讲透跨引擎上下文交接</sub> | Multi-agent switching across Claude Code & Codex, portable context architecture, live simulators | [Read →](https://handoff.book.paws.rodeo/) |
-| [**Ego OPS & The OPS Paradigm**](https://ego-ops.book.paws.rodeo/)<br /><sub>拆解 Ego OPS 与 OPS 范式：给没有记忆的 Skills 装上记忆</sub> | Giving stateless AI Agent Skills structured, self-evolving memory with narrated demos & sandboxes | [Read →](https://ego-ops.book.paws.rodeo/) |
-| [**360° Gaze-Follow Craft Manual**](https://gaze.book.paws.rodeo/)<br /><sub>360° 眼神跟随实战手册：从网页架构、视频生成到秒开部署</sub> | Mouse-following 360° character UI, sprite/frame pipeline & 2K web delivery ([Live Demo](https://landing-3d-lab.paws.rodeo/#/demo/gaze-tracking)) | [Read →](https://gaze.book.paws.rodeo/) |
+| [**Coding Agent Context Handoff**](https://handoff.book.paws.rodeo/)<br /><sub>别被一个 Coding Agent 锁死：彻底讲透跨引擎上下文交接</sub> | Multi-agent switching across Claude Code & Codex, portable context architecture, live simulators | [Read&nbsp;→](https://handoff.book.paws.rodeo/) |
+| [**Ego OPS & The OPS Paradigm**](https://ego-ops.book.paws.rodeo/)<br /><sub>拆解 Ego OPS 与 OPS 范式：给没有记忆的 Skills 装上记忆</sub> | Giving stateless AI Agent Skills structured, self-evolving memory with narrated demos & sandboxes | [Read&nbsp;→](https://ego-ops.book.paws.rodeo/) |
+| [**360° Gaze-Follow Craft Manual**](https://gaze.book.paws.rodeo/)<br /><sub>360° 眼神跟随实战手册：从网页架构、视频生成到秒开部署</sub> | Mouse-following 360° character UI, sprite/frame pipeline & 2K web delivery ([Live Demo](https://landing-3d-lab.paws.rodeo/#/demo/gaze-tracking)) | [Read&nbsp;→](https://gaze.book.paws.rodeo/) |
 
 ---
 
