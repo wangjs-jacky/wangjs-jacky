@@ -56,14 +56,14 @@ const jacky = {
         <a href="https://www.npmjs.com/package/@wangjs-jacky/paws"><img src="https://img.shields.io/npm/v/%40wangjs-jacky%2Fpaws?style=flat-square&logo=npm" alt="npm" /></a>
         <a href="https://paws.rodeo"><img src="https://img.shields.io/badge/Site-paws.rodeo-0f766e?style=flat-square" alt="paws.rodeo" /></a>
       </p>
-      <p><code>AI Agents</code> <code>Cross-Device</code> <code>CLI</code> <code>TypeScript</code> <code>Self-Hostable</code></p>
+      <p><code>AI Agents</code> <code>Cross-Device</code> <code>CLI</code> <code>TypeScript</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/wangjs-jacky/page-review">Page Review</a></h3>
       <p>Pin elements, select regions, or record clips directly on live web pages, then hand off structured annotations, screenshots, and video evidence to terminal coding agents via a read-only CLI.</p>
       <p>
-        <a href="https://github.com/wangjs-jacky/page-review"><img src="https://img.shields.io/github/stars/wangjs-jacky/page-review?style=social" alt="stars" /></a>
-        <a href="https://page-review.paws.rodeo/"><img src="https://img.shields.io/badge/Site-page--review-1f6feb?style=flat-square" alt="Page Review" /></a>
+        <a href="https://page-review.paws.rodeo/"><img src="https://img.shields.io/badge/Site-page--review.paws.rodeo-1f6feb?style=flat-square" alt="Page Review" /></a>
+        <a href="https://github.com/wangjs-jacky/page-review"><img src="https://img.shields.io/badge/Extension%20%2B%20CLI-Open%20Source-1e293b?style=flat-square" alt="Extension and CLI" /></a>
       </p>
       <p><code>Browser Extension</code> <code>Visual QA</code> <code>AI Handoff</code> <code>CLI</code></p>
     </td>
@@ -93,11 +93,11 @@ const jacky = {
 
 | Project / Note | What it does |
 | --- | --- |
-| [`ego-harness`](https://github.com/wangjs-jacky/ego-harness) | Local-first browser site experience packs (`sites + operations`) via CLI, Skills & Git (`@wangjs-jacky/ego-harness`). |
+| [`ego-harness`](https://github.com/wangjs-jacky/ego-harness) | Local-first browser site experience packs (`sites + operations`) via CLI, Skills & Git. |
 | [`jacky-skills-package`](https://github.com/wangjs-jacky/jacky-skills-package) | `j-skills` CLI for linking, installing, and managing Agent Skills across 35+ runtimes. |
-| [`agent-skill-evaluation`](https://github.com/wangjs-jacky/agent-skill-evaluation) | Local-first Agent & Skill evaluation harness with configurable metrics, evidence, and Playwright E2E. |
+| [`agent-skill-evaluation`](https://github.com/wangjs-jacky/agent-skill-evaluation) | Local-first Agent & Skill evaluation harness with configurable metrics and Playwright E2E. |
 | [`paper-room-typewriter`](https://github.com/wangjs-jacky/paper-room-typewriter) | Blender layered-asset interactive typewriter webpage & craft archive ([Demo](https://typewriter.paws.rodeo/)). |
-| **Web Knowledge Books** | Offline single-file interactive HTML deep dives: [Ego OPS & OPS Paradigm](https://ego-ops.book.paws.rodeo/) · [360° Gaze-Follow Craft](https://gaze.book.paws.rodeo/). |
+| **Web Knowledge Books** | Offline single-file interactive HTML deep dives: [Ego OPS](https://ego-ops.book.paws.rodeo/) · [360° Gaze-Follow](https://gaze.book.paws.rodeo/). |
 | [`jacky.me`](https://github.com/wangjs-jacky/jacky.me) | Personal workbench, interactive showcases, and engineering notes ([jacky.paws.rodeo](https://jacky.paws.rodeo/)). |
 
 ---
