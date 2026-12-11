@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://jacky.paws.rodeo/">
-    <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1e293b,100:0f766e&fontColor=ffffff&text=Jacky%20Wang&fontSize=46&fontAlign=50&fontAlignY=38&desc=AI%20Coding%20Workflows%20%7C%20Agent%20Skills%20%7C%20Web%20Craft&descSize=16&descAlign=50&descAlignY=58&animation=fadeIn" alt="Jacky Wang" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1e293b,100:0f766e&fontColor=ffffff&text=Jackie&fontSize=48&fontAlign=50&fontAlignY=38&desc=AI%20Coding%20Workflows%20%7C%20Agent%20Skills%20%7C%20Web%20Craft&descSize=16&descAlign=50&descAlignY=58&animation=fadeIn" alt="Jackie" />
   </a>
 
   <p>
@@ -23,10 +23,10 @@
 
 ## 👋 About
 
-I’m **Jacky (王家盛)**, an engineer building AI coding tools, reusable agent workflows, and interactive web experiences. I turn recurring friction in daily work into small, practical tools — and document how each solution works and gets verified.
+I’m **Jackie (王家盛)**, an engineer building AI coding tools, reusable agent workflows, and interactive web experiences. I turn recurring friction in daily work into small, practical tools — and document how each solution works and gets verified.
 
 ```ts
-const jacky = {
+const jackie = {
   focus: ['AI Coding Agents', 'Agent Skills & OPS', 'Web Interaction', 'Design & Motion'],
   stack: ['TypeScript', 'React', 'Node.js', 'Cloudflare', 'Playwright', 'Shell'],
   research: ['Multi-Agent Handoff', 'Self-Evolving OPS Memory', 'Interactive Knowledge Books', '3D & Gaze Web UI'],
