@@ -125,7 +125,7 @@ const jackie = {
   </picture>
 </div>
 
-<details>
+<details open>
   <summary><b>Contribution snake</b></summary>
   <br />
   <div align="center">
